@@ -51,7 +51,7 @@ moises-robotics.github.io/
 1. **Hero**
    - Name: "Moises Clint Balbuena" (serif headline)
    - Role line: "Robotics · AI · 3D Printing" (amber, uppercase, letterspaced)
-   - One-sentence intro, max one sentence — deliberately non-wordy. Seed:
+   - Intro of one to two short sentences — deliberately non-wordy. Seed:
      "Robotics Engineering student at Ateneo de Davao. I build things that
      move, think, and take shape."
    - Three pill buttons:
