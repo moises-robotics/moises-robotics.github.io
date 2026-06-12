@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}} — Moises Balbuena</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       HOW TO USE THIS TEMPLATE
+       1. Copy this file to projects/<your-slug>.html
+       2. Replace every {{TOKEN}}:
+          {{TITLE}}    project name
+          {{CATEGORY}} Robotics | AI | 3D Printing | Beyond the Lab
+          {{ANCHOR}}   robotics | ai | printing | beyond  (back-link target)
+          {{TAGS}}     <span class="tag">C++</span> ... (delete the div for hobby pages)
+          {{IMAGE}}    ../assets/<your-photo> (placeholder.svg until you have one)
+       3. Write the Overview / Build / Results sections.
+       4. Add a card for it in index.html (see comment there).
+       ============================================================ -->
+  <div class="container">
+    <nav class="topbar">
+      <a href="../index.html#{{ANCHOR}}">&larr; Back to portfolio</a>
+      <a href="../index.html">Moises Balbuena</a>
+    </nav>
+    <article class="detail">
+      <div class="section-label">{{CATEGORY}}</div>
+      <h1>{{TITLE}}</h1>
+      <div class="tags">{{TAGS}}</div>
+      <img class="detail-hero" src="{{IMAGE}}" alt="{{TITLE}}">
+      <h2>Overview</h2>
+      <p>[Placeholder] What this project is, why it was built, and what it does. Replace with real content.</p>
+      <h2>Build / How it works</h2>
+      <p>[Placeholder] The documentation body: design decisions, photos, wiring, code, iterations. Replace with real content.</p>
+      <h2>Results</h2>
+      <p>[Placeholder] Outcome, lessons learned, and links (GitHub repo, demo video). Replace with real content.</p>
+    </article>
+  </div>
+</body>
+</html>
