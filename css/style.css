@@ -1,0 +1,104 @@
+/* ===== Theme: warm dark editorial =====
+   All colors live here. Change a variable, change the site. */
+:root {
+  --bg: #16181d;
+  --bg-2: #1d2026;
+  --border: #26282e;
+  --border-2: #44474f;
+  --text: #f5f0e8;
+  --muted: #a8a29a;
+  --faint: #5c5f66;
+  --accent: #f0a05a;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+}
+.hero h1 { font-family: var(--serif); font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 600; }
+.kicker { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 0.85rem; margin-top: 10px; }
+.intro { color: var(--muted); max-width: 540px; margin-top: 18px; }
+.btn-row { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+.btn { display: inline-block; border-radius: 999px; padding: 10px 24px; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+.btn-primary { background: var(--accent); color: var(--bg); font-weight: 600; }
+.btn-primary:hover { filter: brightness(1.12); }
+.btn-ghost { border: 1px solid var(--border-2); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.scroll-cue { margin-top: 56px; color: var(--faint); font-size: 0.9rem; }
+
+/* ===== Portfolio shelves ===== */
+.shelf { border-top: 1px solid var(--border); padding: 56px 0; }
+.section-label { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; }
+
+.row-wrap { position: relative; margin-top: 20px; }
+.card-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-2) transparent;
+}
+.card {
+  position: relative;
+  flex: 0 0 260px;
+  height: 170px;
+  border-radius: 12px;
+  overflow: hidden;
+  scroll-snap-align: start;
+  text-decoration: none;
+}
+.card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s; }
+.card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.85)); }
+.card-title { position: absolute; bottom: 14px; left: 16px; right: 16px; color: var(--text); font-weight: 600; z-index: 1; }
+.card:hover img { transform: scale(1.05); }
+.card.small { flex: 0 0 200px; height: 120px; }
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-2);
+  background: var(--bg-2);
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+  z-index: 2;
+}
+.arrow:hover { border-color: var(--accent); color: var(--accent); }
+.arrow.left { left: -14px; }
+.arrow.right { right: -14px; }
+@media (hover: none) { .arrow { display: none; } }
+
+/* ===== Footer ===== */
+footer { border-top: 1px solid var(--border); padding: 32px 0 48px; color: var(--faint); font-size: 0.9rem; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--accent); }
+.footer-line { display: flex; gap: 18px; flex-wrap: wrap; }
+
+/* ===== Detail pages ===== */
+.topbar { display: flex; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--border); }
+.topbar a { color: var(--muted); text-decoration: none; }
+.topbar a:hover { color: var(--accent); }
+.detail { padding: 48px 0 72px; max-width: 760px; }
+.detail h1 { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; margin-top: 8px; }
+.tags { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.tag { background: var(--border); color: var(--muted); border-radius: 6px; padding: 4px 10px; font-size: 0.8rem; }
+.detail-hero { width: 100%; border-radius: 12px; margin-top: 24px; display: block; }
+.detail h2 { font-size: 1.2rem; margin-top: 36px; }
+.detail p { color: var(--muted); margin-top: 10px; }
