@@ -1,6 +1,7 @@
 /* ===== Theme: warm dark editorial =====
    All colors live here. Change a variable, change the site. */
 :root {
+  color-scheme: dark;
   --bg: #16181d;
   --bg-2: #1d2026;
   --border: #26282e;
@@ -30,11 +31,12 @@ body { background: var(--bg); color: var(--text); font-family: var(--sans); line
 .kicker { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 0.85rem; margin-top: 10px; }
 .intro { color: var(--muted); max-width: 540px; margin-top: 18px; }
 .btn-row { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
-.btn { display: inline-block; border-radius: 999px; padding: 10px 24px; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; }
+.btn { display: inline-block; border-radius: 999px; padding: 10px 24px; font-size: 0.95rem; text-decoration: none; transition: filter 0.2s, border-color 0.2s, color 0.2s; }
 .btn-primary { background: var(--accent); color: var(--bg); font-weight: 600; }
 .btn-primary:hover { filter: brightness(1.12); }
 .btn-ghost { border: 1px solid var(--border-2); color: var(--text); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .scroll-cue { margin-top: 56px; color: var(--faint); font-size: 0.9rem; }
 
 /* ===== Portfolio shelves ===== */
@@ -61,8 +63,8 @@ body { background: var(--bg); color: var(--text); font-family: var(--sans); line
   text-decoration: none;
 }
 .card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s; }
-.card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.85)); }
-.card-title { position: absolute; bottom: 14px; left: 16px; right: 16px; color: var(--text); font-weight: 600; z-index: 1; }
+.card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.85)); z-index: 1; }
+.card-title { position: absolute; bottom: 14px; left: 16px; right: 16px; color: var(--text); font-weight: 600; z-index: 2; }
 .card:hover img { transform: scale(1.05); }
 .card.small { flex: 0 0 200px; height: 120px; }
 
@@ -81,8 +83,13 @@ body { background: var(--bg); color: var(--text); font-family: var(--sans); line
   z-index: 2;
 }
 .arrow:hover { border-color: var(--accent); color: var(--accent); }
+.arrow:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .arrow.left { left: -14px; }
 .arrow.right { right: -14px; }
+@media (max-width: 480px) {
+  .arrow.left { left: 4px; }
+  .arrow.right { right: 4px; }
+}
 @media (hover: none) { .arrow { display: none; } }
 
 /* ===== Footer ===== */
