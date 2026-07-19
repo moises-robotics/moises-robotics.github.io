@@ -3,14 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Moises Clint Balbuena — Robotics · AI · 3D Printing</title>
+  <title>Moises Clint Balbuena &mdash; Robotics &middot; AI &middot; 3D Printing</title>
   <meta name="description" content="Portfolio of Moises Clint Balbuena, Robotics Engineering student at Ateneo de Davao University.">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
+
+  <nav class="topnav" aria-label="Site">
+    <div class="container">
+      <a class="brand" href="#top">Moises Balbuena</a>
+      <div class="topnav-links">
+        <a href="#robotics">Robotics</a>
+        <a href="#ai">AI</a>
+        <a href="#printing">3D Printing</a>
+        <a href="#beyond">Beyond</a>
+      </div>
+    </div>
+  </nav>
 
   <header class="hero">
-    <div class="container">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">Davao City, Philippines</p>
       <h1>Moises Clint Balbuena</h1>
       <div class="kicker">Robotics &middot; AI &middot; 3D Printing</div>
       <p class="intro">Robotics Engineering student at Ateneo de Davao. I build things that move, think, and take shape.</p>
@@ -19,7 +32,7 @@
         <a class="btn btn-ghost" href="https://github.com/moises-robotics" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/moises-balbuena" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
-      <div class="scroll-cue">&#8964; scroll</div>
+      <div class="scroll-cue" aria-hidden="true">&darr;</div>
     </div>
   </header>
 
@@ -27,111 +40,168 @@
        HOW TO ADD A PROJECT CARD
        Copy one <a class="card"> block below into the right section,
        point href at your new page in projects/, swap the img src for
-       your photo in assets/, and update both the alt and the title.
+       your photo in assets/, and update the card-title text.
        ============================================================ -->
-
   <main>
-  <section class="shelf" id="robotics">
-    <div class="container">
-      <h2 class="section-label">01 &mdash; Robotics</h2>
-      <div class="row-wrap">
-        <button class="arrow left" aria-label="Scroll left">&larr;</button>
-        <div class="card-row">
-          <a class="card" href="projects/robotics-1.html">
-            <img src="assets/placeholder.svg" alt="Robotics Project 1">
-            <span class="card-title">Robotics Project 1</span>
-          </a>
-          <a class="card" href="projects/robotics-2.html">
-            <img src="assets/placeholder.svg" alt="Robotics Project 2">
-            <span class="card-title">Robotics Project 2</span>
-          </a>
-          <a class="card" href="projects/robotics-3.html">
-            <img src="assets/placeholder.svg" alt="Robotics Project 3">
-            <span class="card-title">Robotics Project 3</span>
-          </a>
-        </div>
-        <button class="arrow right" aria-label="Scroll right">&rarr;</button>
-      </div>
-    </div>
-  </section>
 
-  <section class="shelf" id="ai">
-    <div class="container">
-      <h2 class="section-label">02 &mdash; AI</h2>
-      <div class="row-wrap">
-        <button class="arrow left" aria-label="Scroll left">&larr;</button>
-        <div class="card-row">
-          <a class="card" href="projects/ai-1.html">
-            <img src="assets/placeholder.svg" alt="AI Project 1">
-            <span class="card-title">AI Project 1</span>
-          </a>
-          <a class="card" href="projects/ai-2.html">
-            <img src="assets/placeholder.svg" alt="AI Project 2">
-            <span class="card-title">AI Project 2</span>
-          </a>
-          <a class="card" href="projects/ai-3.html">
-            <img src="assets/placeholder.svg" alt="AI Project 3">
-            <span class="card-title">AI Project 3</span>
-          </a>
+    <section class="shelf" id="robotics">
+      <span class="shelf-num" aria-hidden="true">01</span>
+      <div class="container reveal">
+        <h2 class="section-label">01 &mdash; Robotics</h2>
+        <p class="section-tagline">Things that move.</p>
+        <div class="row-wrap">
+          <button class="arrow left" aria-label="Scroll left">&larr;</button>
+          <div class="card-row">
+            <a class="card" href="projects/robotics-1.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">Robotics Project 1</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/robotics-2.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">Robotics Project 2</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/robotics-3.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">Robotics Project 3</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/robotics-4.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">Robotics Project 4</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/robotics-5.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">Robotics Project 5</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+          </div>
+          <button class="arrow right" aria-label="Scroll right">&rarr;</button>
         </div>
-        <button class="arrow right" aria-label="Scroll right">&rarr;</button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="shelf" id="printing">
-    <div class="container">
-      <h2 class="section-label">03 &mdash; 3D Printing</h2>
-      <div class="row-wrap">
-        <button class="arrow left" aria-label="Scroll left">&larr;</button>
-        <div class="card-row">
-          <a class="card" href="projects/printing-1.html">
-            <img src="assets/placeholder.svg" alt="3D Printing Project 1">
-            <span class="card-title">3D Printing Project 1</span>
-          </a>
-          <a class="card" href="projects/printing-2.html">
-            <img src="assets/placeholder.svg" alt="3D Printing Project 2">
-            <span class="card-title">3D Printing Project 2</span>
-          </a>
-          <a class="card" href="projects/printing-3.html">
-            <img src="assets/placeholder.svg" alt="3D Printing Project 3">
-            <span class="card-title">3D Printing Project 3</span>
-          </a>
+    <section class="shelf" id="ai">
+      <span class="shelf-num" aria-hidden="true">02</span>
+      <div class="container reveal">
+        <h2 class="section-label">02 &mdash; AI</h2>
+        <p class="section-tagline">Models that think.</p>
+        <div class="row-wrap">
+          <button class="arrow left" aria-label="Scroll left">&larr;</button>
+          <div class="card-row">
+            <a class="card" href="projects/ai-1.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">AI Project 1</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/ai-2.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">AI Project 2</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/ai-3.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">AI Project 3</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/ai-4.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">AI Project 4</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/ai-5.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">AI Project 5</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+          </div>
+          <button class="arrow right" aria-label="Scroll right">&rarr;</button>
         </div>
-        <button class="arrow right" aria-label="Scroll right">&rarr;</button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="shelf" id="beyond">
-    <div class="container">
-      <h2 class="section-label">Beyond the Lab</h2>
-      <div class="row-wrap">
-        <div class="card-row">
-          <a class="card small" href="beyond/running.html">
-            <img src="assets/placeholder.svg" alt="Running">
-            <span class="card-title"><span aria-hidden="true">&#127939;</span> Running</span>
-          </a>
-          <a class="card small" href="beyond/reading.html">
-            <img src="assets/placeholder.svg" alt="Reading">
-            <span class="card-title"><span aria-hidden="true">&#128218;</span> Reading</span>
-          </a>
-          <a class="card small" href="beyond/hiking.html">
-            <img src="assets/placeholder.svg" alt="Hiking">
-            <span class="card-title"><span aria-hidden="true">&#9968;</span> Hiking</span>
-          </a>
+    <section class="shelf" id="printing">
+      <span class="shelf-num" aria-hidden="true">03</span>
+      <div class="container reveal">
+        <h2 class="section-label">03 &mdash; 3D Printing</h2>
+        <p class="section-tagline">Parts that take shape.</p>
+        <div class="row-wrap">
+          <button class="arrow left" aria-label="Scroll left">&larr;</button>
+          <div class="card-row">
+            <a class="card" href="projects/printing-1.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">3D Printing Project 1</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/printing-2.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">3D Printing Project 2</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/printing-3.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">3D Printing Project 3</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/printing-4.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">3D Printing Project 4</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+            <a class="card" href="projects/printing-5.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title">3D Printing Project 5</span>
+              <span class="card-hint" aria-hidden="true">View project &rarr;</span>
+            </a>
+          </div>
+          <button class="arrow right" aria-label="Scroll right">&rarr;</button>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="shelf" id="beyond">
+      <div class="container reveal">
+        <h2 class="section-label">Beyond the Lab</h2>
+        <p class="section-tagline">Life off the workbench.</p>
+        <div class="row-wrap">
+          <div class="card-row">
+            <a class="card small" href="beyond/running.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title"><span aria-hidden="true">&#127939;</span> Running</span>
+              <span class="card-hint" aria-hidden="true">Read more &rarr;</span>
+            </a>
+            <a class="card small" href="beyond/reading.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title"><span aria-hidden="true">&#128218;</span> Reading</span>
+              <span class="card-hint" aria-hidden="true">Read more &rarr;</span>
+            </a>
+            <a class="card small" href="beyond/hiking.html">
+              <img src="assets/placeholder.jpg" alt="" draggable="false">
+              <span class="card-title"><span aria-hidden="true">&#9968;</span> Hiking</span>
+              <span class="card-hint" aria-hidden="true">Read more &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
-    <div class="container footer-line">
-      <a href="mailto:mcmbalbuena@addu.edu.ph">mcmbalbuena@addu.edu.ph</a>
-      <span>Davao City, Philippines</span>
-      <a href="https://github.com/moises-robotics" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/moises-balbuena" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <div class="container reveal">
+      <p class="footer-title">Let's build something.</p>
+      <p class="footer-sub">Open to internships, collaborations, and good conversations about robots.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="mailto:mcmbalbuena@addu.edu.ph">Say hello &rarr;</a>
+      </div>
+      <div class="footer-line">
+        <a href="mailto:mcmbalbuena@addu.edu.ph">mcmbalbuena@addu.edu.ph</a>
+        <span>Davao City, Philippines</span>
+        <a href="https://github.com/moises-robotics" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/moises-balbuena" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </div>
   </footer>
 
